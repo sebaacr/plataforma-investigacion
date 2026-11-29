@@ -16,7 +16,6 @@ function salir() {
     <RouterLink to="/" class="logos" aria-label="Ir al portal público">
       <span class="logo logo-texto"><b>UNACH</b></span>
       <span class="logo"><img src="/logos/crea-evas.svg" alt="CREA-EVAS" /></span>
-      <span class="logo logo-texto"><small>Ingeniería</small><b>Informática</b></span>
       <span class="logo logo-texto"><b>CDT</b></span>
     </RouterLink>
     <nav>
