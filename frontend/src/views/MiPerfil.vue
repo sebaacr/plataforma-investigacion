@@ -49,6 +49,8 @@ async function guardar() {
     <label>Carrera <input v-model="formulario.carrera" maxlength="150" /></label>
     <label>Programa de posgrado <input v-model="formulario.posgrado" maxlength="150" placeholder="Opcional" /></label>
     <label>Asignaturas <input v-model="formulario.asignaturasTexto" placeholder="Separadas por coma: Cálculo, Física" /></label>
+    <label>Perfil ORCID <input v-model="formulario.orcid" type="url" placeholder="https://orcid.org/0000-0000-0000-0000" /></label>
+    <label>Perfil ResearchGate <input v-model="formulario.researchgate" type="url" placeholder="https://www.researchgate.net/profile/..." /></label>
     <p v-if="error" class="error">{{ error }}</p>
     <p v-if="mensaje" class="exito">{{ mensaje }}</p>
     <button class="boton" type="submit" :disabled="guardando">{{ guardando ? 'Guardando...' : 'Guardar' }}</button>

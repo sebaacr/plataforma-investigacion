@@ -114,7 +114,7 @@ test('el filtro por fase muestra solo proyectos publicados en esa fase y se comb
 })
 
 test('solo se aceptan enlaces http y https', () => {
-  assert.equal(enlaceSeguro('https://example.org/articulo'), 'https://example.org/articulo')
+  assert.equal(enlaceSeguro('https://orcid.org/0000-0002-1825-0097'), 'https://orcid.org/0000-0002-1825-0097')
   assert.equal(enlaceSeguro('javascript:alert(1)'), '')
   assert.equal(enlaceSeguro('no es un enlace'), '')
   assert.equal(enlaceSeguro(''), '')

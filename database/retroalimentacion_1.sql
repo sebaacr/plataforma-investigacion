@@ -9,12 +9,14 @@
 USE plataforma_investigacion;
 
 -- ---------------------------------------------------------------------
--- USUARIO: perfil académico público (filiación)
+-- USUARIO: perfil académico público (filiación y difusión académica)
 -- ---------------------------------------------------------------------
 ALTER TABLE usuario
   ADD COLUMN facultad      VARCHAR(150),
   ADD COLUMN carrera       VARCHAR(150),
-  ADD COLUMN posgrado      VARCHAR(150);
+  ADD COLUMN posgrado      VARCHAR(150),
+  ADD COLUMN orcid         VARCHAR(255),
+  ADD COLUMN researchgate  VARCHAR(255);
 
 -- Asignaturas que dicta el investigador (1:N)
 CREATE TABLE asignatura_usuario (
@@ -108,8 +110,9 @@ INSERT INTO ods (numero, nombre, color) VALUES
   (16,'Paz, justicia e instituciones sólidas','#00689D'), (17,'Alianzas para lograr los objetivos','#19486A');
 
 UPDATE usuario SET facultad = 'Facultad de Educación', carrera = 'Pedagogía en Educación Básica',
-  posgrado = 'Magíster en Educación' WHERE id = 2;
-UPDATE usuario SET facultad = 'Facultad de Ingeniería', carrera = 'Ingeniería Civil en Informática' WHERE id = 3;
+  posgrado = 'Magíster en Educación', orcid = 'https://orcid.org/0000-0002-1825-0097' WHERE id = 2;
+UPDATE usuario SET facultad = 'Facultad de Ingeniería', carrera = 'Ingeniería Civil en Informática',
+  researchgate = 'https://www.researchgate.net/' WHERE id = 3;
 UPDATE usuario SET carrera = 'Psicología' WHERE id = 4;
 UPDATE usuario SET carrera = 'Ingeniería en Estadística' WHERE id = 5;
 
