@@ -148,10 +148,10 @@ async function guardar() {
 </template>
 
 <style scoped>
-fieldset { border: 1px solid #ddd; margin: 10px 0 15px; padding: 10px 15px 15px; max-width: 760px; }
+fieldset { border: 1px solid #ddd; margin: 10px 0 15px; padding: 10px 15px 15px; max-width: 760px; border-radius: var(--radio); }
 legend { font-weight: 600; padding: 0 5px; }
 .selector-ods { display: flex; flex-wrap: wrap; gap: 6px; }
-.opcion-ods { padding: 0; border: 3px solid transparent; background: none; cursor: pointer; opacity: .35; }
+.opcion-ods { padding: 0; border: 3px solid transparent; background: none; cursor: pointer; opacity: .35; border-radius: 12px; display: flex; }
 .opcion-ods.elegido { opacity: 1; border-color: var(--azul); }
 .fila-articulo { display: flex; gap: 8px; align-items: center; }
 .fila-articulo input { margin: 4px 0; }

@@ -47,7 +47,7 @@ const proyecto = computed(() => proyectos.value.find(p => p.id === publicacion.v
 
 <style scoped>
 .publicacion { display: flex; gap: 25px; margin-top: 15px; align-items: flex-start; }
-.portada-articulo { width: 220px; max-width: 40%; border: 1px solid #ddd; }
+.portada-articulo { width: 220px; max-width: 40%; border: 1px solid #ddd; border-radius: var(--radio); }
 .meta { color: #666; margin: 4px 0; }
 .resumen { line-height: 1.6; white-space: pre-line; }
 @media (max-width: 700px) {
