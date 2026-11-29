@@ -24,7 +24,6 @@ function salir() {
     <RouterLink to="/" class="logos" aria-label="Ir al portal público">
       <span class="logo logo-texto"><b>UNACH</b></span>
       <span class="logo"><img src="/logos/crea-evas.svg" alt="CREA-EVAS" /></span>
-      <span class="logo logo-texto"><small>Ingeniería</small><b>Informática</b></span>
       <span class="logo logo-texto"><b>CDT</b></span>
     </RouterLink>
     <nav class="nav-top">
@@ -64,7 +63,6 @@ function salir() {
 .logo img { height: 38px; display: block; }
 .logo-texto { flex-direction: column; justify-content: center; color: var(--azul); line-height: 1.1; }
 .logo-texto b { font-size: 15px; font-weight: 800; letter-spacing: .5px; }
-.logo-texto small { font-size: 10px; text-transform: uppercase; letter-spacing: .8px; color: #5b6b7c; }
 
 .nav-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .nav-boton { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; transition: background .15s, color .15s, border-color .15s, transform .15s; }
@@ -85,10 +83,9 @@ function salir() {
   .nav-top { width: 100%; justify-content: center; }
   .nav-boton { padding: 7px 13px; font-size: 13px; }
   .usuario-chip { order: -1; width: 100%; justify-content: center; background: transparent; }
-  .logos { width: 100%; justify-content: space-between; padding: 5px 4px; }
+  .logos { width: 100%; justify-content: center; padding: 5px 4px; }
   .logo { height: 30px; padding: 0 7px; }
   .logo img { height: 26px; }
   .logo-texto b { font-size: 12px; }
-  .logo-texto small { font-size: 8px; letter-spacing: .4px; }
 }
 </style>
