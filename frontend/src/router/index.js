@@ -15,6 +15,7 @@ import Dashboard from '../views/Dashboard.vue'
 import MisProyectos from '../views/investigador/MisProyectos.vue'
 import VistaProyecto from '../views/investigador/VistaProyecto.vue'
 import MisTareas from '../views/colaborador/MisTareas.vue'
+import MisProyectosColaborador from '../views/colaborador/MisProyectosColaborador.vue'
 import MiPerfil from '../views/MiPerfil.vue'
 
 
@@ -38,7 +39,8 @@ const rutas = [
   { path: '/mi-perfil', component: MiPerfil, meta: { roles: ['investigador', 'colaborador'] } },
   { path: '/gestion/:id', component: VistaProyecto, meta: { roles: ['investigador', 'admin'] } },
 
-  { path: '/mis-tareas', component: MisTareas, meta: { roles: ['colaborador'] } }
+  { path: '/mis-tareas', component: MisTareas, meta: { roles: ['colaborador'] } },
+  { path: '/mis-proyectos-colaborador', component: MisProyectosColaborador, meta: { roles: ['colaborador'] } }
 ]
 
 const router = createRouter({ history: createWebHistory(), routes: rutas })

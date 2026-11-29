@@ -20,7 +20,8 @@
     { "id": "1", "proyectoId": "1", "usuarioId": "4", "funcion": "colaborador", "fechaIngreso": "2026-09-01" },
     { "id": "2", "proyectoId": "1", "usuarioId": "5", "funcion": "colaborador", "fechaIngreso": "2026-09-10" },
     { "id": "3", "proyectoId": "2", "usuarioId": "5", "funcion": "colaborador", "fechaIngreso": "2026-10-01" },
-    { "id": "4", "proyectoId": "1", "usuarioId": "3", "funcion": "coinvestigador", "fechaIngreso": "2026-09-01" }
+    { "id": "4", "proyectoId": "1", "usuarioId": "3", "funcion": "coinvestigador", "fechaIngreso": "2026-09-01" },
+    { "id": "5", "proyectoId": "2", "usuarioId": "4", "funcion": "colaborador", "fechaIngreso": "2026-11-20" }
   ],
   "etapas": [
     { "id": "1", "proyectoId": "1", "nombre": "Planificación", "orden": 1, "fechaInicio": "2026-09-01", "fechaFin": "2026-09-30" },
