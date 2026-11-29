@@ -5,21 +5,22 @@
     { "id": "3", "nombre": "colaborador" }
   ],
   "usuarios": [
-    { "id": "1", "nombre": "Administrador", "correo": "admin@unach.cl", "rol": "admin", "especialidad": "", "institucion": "UNACH", "activo": true },
-    { "id": "2", "nombre": "Dra. Ana Pérez", "correo": "aperez@unach.cl", "rol": "investigador", "especialidad": "Educación", "institucion": "UNACH", "activo": true },
-    { "id": "3", "nombre": "Dr. Luis Muñoz", "correo": "lmunoz@unach.cl", "rol": "investigador", "especialidad": "Informática", "institucion": "UNACH", "activo": true },
-    { "id": "4", "nombre": "Juan Soto", "correo": "jsoto@unach.cl", "rol": "colaborador", "especialidad": "Psicología", "institucion": "UNACH", "activo": true },
-    { "id": "5", "nombre": "María López", "correo": "mlopez@unach.cl", "rol": "colaborador", "especialidad": "Estadística", "institucion": "UNACH", "activo": true }
+    { "id": "1", "nombre": "Administrador", "correo": "admin@unach.cl", "rol": "admin", "especialidad": "", "institucion": "UNACH", "activo": true, "facultad": "", "carrera": "", "posgrado": "", "asignaturas": [], "orcid": "", "researchgate": "" },
+    { "id": "2", "nombre": "Dra. Ana Pérez", "correo": "aperez@unach.cl", "rol": "investigador", "especialidad": "Educación", "institucion": "UNACH", "activo": true, "facultad": "Facultad de Educación", "carrera": "Pedagogía en Educación Básica", "posgrado": "Magíster en Educación", "asignaturas": ["Metodología de la investigación", "Evaluación educativa"], "orcid": "https://orcid.org/0000-0002-1825-0097", "researchgate": "" },
+    { "id": "3", "nombre": "Dr. Luis Muñoz", "correo": "lmunoz@unach.cl", "rol": "investigador", "especialidad": "Informática", "institucion": "UNACH", "activo": true, "facultad": "Facultad de Ingeniería", "carrera": "Ingeniería Civil en Informática", "posgrado": "", "asignaturas": ["Inteligencia artificial", "Ingeniería web"], "orcid": "", "researchgate": "https://www.researchgate.net/" },
+    { "id": "4", "nombre": "Juan Soto", "correo": "jsoto@unach.cl", "rol": "colaborador", "especialidad": "Psicología", "institucion": "UNACH", "activo": true, "facultad": "", "carrera": "Psicología", "posgrado": "", "asignaturas": [], "orcid": "", "researchgate": "" },
+    { "id": "5", "nombre": "María López", "correo": "mlopez@unach.cl", "rol": "colaborador", "especialidad": "Estadística", "institucion": "UNACH", "activo": true, "facultad": "", "carrera": "Ingeniería en Estadística", "posgrado": "", "asignaturas": [], "orcid": "", "researchgate": "" }
   ],
   "proyectos": [
-    { "id": "1", "titulo": "Hábitos de estudio en estudiantes de primer año", "objetivo": "Analizar los hábitos de estudio de los estudiantes de primer año y su relación con el rendimiento académico.", "faseActual": "Comité de ética", "estado": "activo", "esPublico": true, "liderId": "2", "fechaInicio": "2026-09-01", "fechaFin": "2027-02-28" },
-    { "id": "2", "titulo": "Uso de IA en la educación rural", "objetivo": "Evaluar el impacto de herramientas de inteligencia artificial en escuelas rurales de Ñuble.", "faseActual": "Planificación", "estado": "activo", "esPublico": true, "liderId": "3", "fechaInicio": "2026-10-01", "fechaFin": "2027-06-30" },
-    { "id": "3", "titulo": "Calidad del agua en Chillán", "objetivo": "Medir parámetros de calidad del agua en distintos sectores de la ciudad.", "faseActual": "Planificación", "estado": "pendiente", "esPublico": false, "liderId": "2", "fechaInicio": "2026-11-15", "fechaFin": "2027-08-30" }
+    { "id": "1", "titulo": "Hábitos de estudio en estudiantes de primer año", "objetivo": "Analizar los hábitos de estudio de los estudiantes de primer año y su relación con el rendimiento académico.", "faseActual": "Comité de ética", "estado": "activo", "esPublico": true, "destacado": true, "liderId": "2", "fechaInicio": "2026-09-01", "fechaFin": "2027-02-28", "resumen": "Estudio de los hábitos de estudio de estudiantes de primer año mediante encuestas y registros académicos, para identificar prácticas asociadas a un mejor rendimiento.", "resultadosEsperados": "Caracterización de los hábitos de estudio y su relación con las notas del primer semestre.", "impactoEsperado": "Orientar los programas de acompañamiento estudiantil de la universidad.", "ods": [4], "articulos": [{ "titulo": "Artículo de ejemplo sobre hábitos de estudio", "url": "https://example.org/articulo-habitos" }] },
+    { "id": "2", "titulo": "Uso de IA en la educación rural", "objetivo": "Evaluar el impacto de herramientas de inteligencia artificial en escuelas rurales de Ñuble.", "faseActual": "Planificación", "estado": "activo", "esPublico": true, "destacado": true, "liderId": "3", "fechaInicio": "2026-10-01", "fechaFin": "2027-06-30", "resumen": "Implementación y evaluación de herramientas de inteligencia artificial como apoyo docente en escuelas rurales de la región de Ñuble.", "resultadosEsperados": "Medición del uso de las herramientas y de su efecto en el aprendizaje.", "impactoEsperado": "Reducir brechas de acceso a tecnología educativa en sectores rurales.", "ods": [4, 9, 10], "articulos": [] },
+    { "id": "3", "titulo": "Calidad del agua en Chillán", "objetivo": "Medir parámetros de calidad del agua en distintos sectores de la ciudad.", "faseActual": "Planificación", "estado": "pendiente", "esPublico": false, "destacado": false, "liderId": "2", "fechaInicio": "2026-11-15", "fechaFin": "2027-08-30", "resumen": "", "resultadosEsperados": "", "impactoEsperado": "", "ods": [6], "articulos": [] }
   ],
   "participaciones": [
     { "id": "1", "proyectoId": "1", "usuarioId": "4", "funcion": "colaborador", "fechaIngreso": "2026-09-01" },
     { "id": "2", "proyectoId": "1", "usuarioId": "5", "funcion": "colaborador", "fechaIngreso": "2026-09-10" },
-    { "id": "3", "proyectoId": "2", "usuarioId": "5", "funcion": "colaborador", "fechaIngreso": "2026-10-01" }
+    { "id": "3", "proyectoId": "2", "usuarioId": "5", "funcion": "colaborador", "fechaIngreso": "2026-10-01" },
+    { "id": "4", "proyectoId": "1", "usuarioId": "3", "funcion": "coinvestigador", "fechaIngreso": "2026-09-01" }
   ],
   "etapas": [
     { "id": "1", "proyectoId": "1", "nombre": "Planificación", "orden": 1, "fechaInicio": "2026-09-01", "fechaFin": "2026-09-30" },
@@ -28,6 +29,10 @@
     { "id": "4", "proyectoId": "1", "nombre": "Informe final", "orden": 4, "fechaInicio": "2027-02-01", "fechaFin": "2027-02-28" },
     { "id": "5", "proyectoId": "2", "nombre": "Planificación", "orden": 1, "fechaInicio": "2026-10-01", "fechaFin": "2026-12-15" },
     { "id": "6", "proyectoId": "2", "nombre": "Trabajo de campo", "orden": 2, "fechaInicio": "2026-12-16", "fechaFin": "2027-04-30" }
+  ],
+  "hitos": [
+    { "id": "1", "proyectoId": "1", "nombre": "Aprobación del comité de ética", "fecha": "2026-11-30", "cumplido": false },
+    { "id": "2", "proyectoId": "1", "nombre": "Entrega del informe final", "fecha": "2027-02-28", "cumplido": false }
   ],
   "tareas": [
     { "id": "1", "etapaId": "1", "proyectoId": "1", "nombre": "Carta de compromiso", "descripcion": "Firmar carta de compromiso del equipo.", "responsableId": "4", "fechaLimite": "2026-09-20", "prioridad": "media", "estado": "cumplida" },
@@ -39,6 +44,11 @@
   "archivos": [
     { "id": "1", "tareaId": "1", "nombre": "carta_compromiso.pdf", "driveUrl": "https://drive.google.com/", "subidoPor": "4", "subidoEn": "2026-09-18", "version": 1 },
     { "id": "2", "tareaId": "2", "nombre": "documento_etica_v1.docx", "driveUrl": "https://drive.google.com/", "subidoPor": "4", "subidoEn": "2026-11-16", "version": 1 }
+  ],
+  "publicaciones": [
+    { "id": "1", "titulo": "Publicación de ejemplo: hábitos de estudio y rendimiento en primer año", "autores": "Ana Pérez, Luis Muñoz", "revista": "Revista de ejemplo en Educación", "anio": 2026, "resumen": "Texto de ejemplo para el resumen del artículo. El administrador reemplaza esta publicación por una real desde el panel de Publicaciones.", "imagenUrl": "", "url": "https://example.org/publicacion-1", "proyectoId": "1", "destacada": true },
+    { "id": "2", "titulo": "Publicación de ejemplo: inteligencia artificial en escuelas rurales", "autores": "Luis Muñoz", "revista": "Revista de ejemplo en Tecnología Educativa", "anio": 2026, "resumen": "Texto de ejemplo para el resumen del artículo.", "imagenUrl": "", "url": "https://example.org/publicacion-2", "proyectoId": "2", "destacada": true },
+    { "id": "3", "titulo": "Publicación de ejemplo no destacada", "autores": "Ana Pérez", "revista": "Revista de ejemplo", "anio": 2025, "resumen": "Esta publicación no aparece en el banner porque no está destacada.", "imagenUrl": "", "url": "https://example.org/publicacion-3", "proyectoId": "", "destacada": false }
   ],
   "historial": [
     { "id": "1", "usuario": "Juan Soto", "entidad": "tarea", "accion": "Subió archivo a \"Documento para comité de ética\"", "fecha": "2026-11-16T10:32:00" },
