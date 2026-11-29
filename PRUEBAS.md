@@ -22,7 +22,7 @@ Las capturas están en [`docs/evidencias/`](docs/evidencias/).
 | P7 | RC-03 / RC-07 | Abrir `/investigador/3` y luego `/investigador/4` | El investigador muestra su filiación, enlaces y proyectos; un colaborador no tiene perfil público | Correcto | Pruebas "el listado de investigadores…" y "administradores, colaboradores e inactivos…" · [captura 1](docs/evidencias/p07a-perfil-investigador.png) · [captura 2](docs/evidencias/p07b-perfil-colaborador-no-disponible.png) |
 | P8 | RF-01 | Iniciar sesión con una cuenta Google verificada y registrada | Entra con su rol; el servidor devuelve solo el perfil de la app (sin tokens de Google) | Correcto | Prueba "acepta un token Google verificado…" · [captura](docs/evidencias/p08-p10-npm-test.png) |
 | P9 | RF-01 | Intentar entrar con token inválido, correo no verificado, nonce incorrecto, cuenta inexistente o desactivada | El servidor rechaza el ingreso en todos los casos | Correcto | Pruebas "rechaza tokens inválidos…", "rechaza usuarios inexistentes, desactivados…" y "rechaza solicitudes incompletas…" · [captura](docs/evidencias/p08-p10-npm-test.png) |
-| P10 | Seguridad | Guardar un enlace `javascript:alert(1)` como ORCID o artículo | El enlace no se muestra ni se acepta; solo se permiten `http` y `https` | Correcto | Pruebas "solo se aceptan enlaces http y https" y "el perfil rechaza enlaces…" · [captura](docs/evidencias/p08-p10-npm-test.png) |
+| P10 | Seguridad | Guardar un enlace `javascript:alert(1)` como artículo relevante o publicación | El enlace no se muestra ni se acepta; solo se permiten `http` y `https` | Correcto | Prueba "solo se aceptan enlaces http y https" · [captura](docs/evidencias/p08-p10-npm-test.png) |
 
 ## Cómo repetir las pruebas manuales
 

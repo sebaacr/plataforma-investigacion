@@ -131,8 +131,6 @@ async function cambiarRol(u, rol) {
     <label>Carrera <input v-model="perfil.carrera" maxlength="150" /></label>
     <label>Programa de posgrado <input v-model="perfil.posgrado" maxlength="150" /></label>
     <label>Asignaturas <input v-model="perfil.asignaturasTexto" placeholder="Separadas por coma" /></label>
-    <label>Perfil ORCID <input v-model="perfil.orcid" type="url" placeholder="https://orcid.org/0000-0000-0000-0000" /></label>
-    <label>Perfil ResearchGate <input v-model="perfil.researchgate" type="url" placeholder="https://www.researchgate.net/profile/..." /></label>
     <button class="boton" type="submit">Guardar perfil</button>
     <a href="#" style="margin-left:10px" @click.prevent="perfilDe = null">Cancelar</a>
   </form>

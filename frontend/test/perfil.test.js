@@ -3,15 +3,15 @@ import test from 'node:test'
 import { validarPerfil, limpiarPerfil, textoAAsignaturas } from '../src/services/perfilAcademico.js'
 import { odsDelProyecto, ODS } from '../src/data/ods.js'
 
-test('el perfil acepta enlaces reales de ORCID y ResearchGate', () => {
-  assert.equal(validarPerfil({ orcid: 'https://orcid.org/0000-0002-1825-0097', researchgate: 'https://www.researchgate.net/profile/X' }), '')
+test('el perfil acepta hasta 15 asignaturas', () => {
   assert.equal(validarPerfil({}), '')
+  assert.equal(validarPerfil({ facultad: 'Facultad de Ingeniería', asignaturas: Array(15).fill('Asignatura') }), '')
+  assert.notEqual(validarPerfil({ asignaturas: Array(16).fill('Asignatura') }), '')
 })
 
-test('el perfil rechaza enlaces de otros sitios o sin https', () => {
-  assert.notEqual(validarPerfil({ orcid: 'https://orcid.org.falso.com/1' }), '')
-  assert.notEqual(validarPerfil({ orcid: 'http://orcid.org/1' }), '')
-  assert.notEqual(validarPerfil({ researchgate: 'javascript:alert(1)' }), '')
+test('el perfil académico solo guarda filiación y asignaturas', () => {
+  const perfil = limpiarPerfil({ facultad: 'Ingeniería', orcid: 'https://orcid.org/1', researchgate: 'x' })
+  assert.deepEqual(Object.keys(perfil), ['facultad', 'carrera', 'posgrado', 'asignaturas'])
 })
 
 test('las asignaturas escritas con comas se guardan como lista', () => {
