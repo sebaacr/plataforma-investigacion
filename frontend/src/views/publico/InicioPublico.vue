@@ -140,21 +140,21 @@ const cantidadProyectos = (usuarioId) => proyectos.value.filter(p => p.liderId =
 <style scoped>
 .portada select { margin: 0 auto; max-width: 550px; }
 .seccion { padding: 10px 20px 20px; }
-.banner-destacado { margin: 20px; background: linear-gradient(110deg, var(--azul-oscuro), var(--azul) 60%, var(--azul-claro)); color: white; padding: 30px; position: relative; min-height: 230px; }
+.banner-destacado { margin: 20px; border-radius: 16px; background: linear-gradient(110deg, var(--azul-oscuro), var(--azul) 60%, var(--azul-claro)); color: white; padding: 30px; position: relative; min-height: 230px; }
 .banner-texto { max-width: 720px; }
 .banner-destacado h2 { color: white; margin: 8px 0; }
 .banner-destacado p { line-height: 1.5; }
 .banner-lider { font-size: 13px; opacity: .9; }
-.etiqueta { background: white; color: var(--azul); font-size: 11px; font-weight: bold; padding: 3px 8px; text-transform: uppercase; }
+.etiqueta { background: white; color: var(--azul); font-size: 11px; font-weight: bold; padding: 3px 10px; text-transform: uppercase; border-radius: 999px; }
 .banner-ods { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
 .banner-destacado .boton { background: white; color: var(--azul); font-weight: 600; }
 .banner-controles { position: absolute; right: 20px; bottom: 15px; display: flex; align-items: center; gap: 6px; }
-.banner-controles button { background: rgba(255,255,255,.2); color: white; border: none; width: 30px; height: 30px; font-size: 18px; cursor: pointer; }
+.banner-controles button { background: rgba(255,255,255,.2); color: white; border: none; width: 30px; height: 30px; font-size: 18px; cursor: pointer; border-radius: 50%; }
 .banner-controles .punto { width: 10px; height: 10px; border-radius: 50%; padding: 0; }
 .banner-controles .punto.activo { background: white; }
 
 .publicaciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 15px; }
-.publicacion-card { background: white; color: var(--texto); text-decoration: none; display: flex; flex-direction: column; border: 1px solid #ddd; }
+.publicacion-card { background: white; color: var(--texto); text-decoration: none; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: var(--radio); overflow: hidden; }
 .publicacion-card:hover { border-color: var(--azul-claro); }
 .publicacion-card img, .sin-portada { width: 100%; height: 130px; object-fit: cover; }
 .sin-portada { background: var(--azul); color: white; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px; font-size: 13px; font-weight: 600; }
@@ -163,7 +163,7 @@ const cantidadProyectos = (usuarioId) => proyectos.value.filter(p => p.liderId =
 .publicacion-texto small { color: #777; }
 
 .investigadores { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-.investigador-card { background: white; display: flex; gap: 12px; align-items: center; padding: 12px; color: var(--texto); text-decoration: none; border: 1px solid #ddd; }
+.investigador-card { background: white; display: flex; gap: 12px; align-items: center; padding: 12px; color: var(--texto); text-decoration: none; border: 1px solid #ddd; border-radius: var(--radio); }
 .investigador-card:hover { border-color: var(--azul-claro); }
 .investigador-card small { display: block; color: #777; }
 .inicial { width: 42px; height: 42px; border-radius: 50%; background: var(--azul-claro); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 18px; flex-shrink: 0; }

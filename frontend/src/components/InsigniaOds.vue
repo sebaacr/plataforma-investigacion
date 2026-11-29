@@ -11,8 +11,9 @@ defineProps({ ods: Object, chica: Boolean })
 </template>
 
 <style scoped>
-.insignia-ods { display: inline-flex; flex-direction: column; justify-content: space-between; width: 96px; height: 96px; padding: 8px; color: white; font-size: 11px; font-weight: 600; line-height: 1.2; text-transform: uppercase; vertical-align: top; }
+.insignia-ods { display: inline-flex; flex-direction: column; justify-content: space-between; gap: 6px; box-sizing: border-box; min-width: 96px; max-width: 170px; min-height: 96px; padding: 8px 10px; color: white; font-size: 11px; font-weight: 600; line-height: 1.2; text-transform: uppercase; vertical-align: top; border-radius: 10px; }
 .insignia-ods b { font-size: 26px; line-height: 1; }
-.insignia-ods.chica { width: 64px; height: 64px; padding: 5px; font-size: 8px; }
+.insignia-ods span { word-break: keep-all; overflow-wrap: normal; hyphens: none; }
+.insignia-ods.chica { min-width: 64px; max-width: 120px; min-height: 64px; padding: 5px 7px; gap: 4px; font-size: 8px; border-radius: 8px; }
 .insignia-ods.chica b { font-size: 18px; }
 </style>
