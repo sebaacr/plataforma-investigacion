@@ -9,6 +9,7 @@ import { usuario } from '../sesion'
       <RouterLink to="/dashboard">Dashboard</RouterLink>
       <RouterLink to="/admin/usuarios">Usuarios</RouterLink>
       <RouterLink to="/admin/proyectos">Proyectos</RouterLink>
+      <RouterLink to="/admin/publicaciones">Publicaciones</RouterLink>
       <RouterLink to="/admin/historial">Historial</RouterLink>
     </template>
 
@@ -18,6 +19,7 @@ import { usuario } from '../sesion'
     </template>
 
     <template v-if="usuario.rol === 'colaborador'">
+      <RouterLink to="/mis-proyectos-colaborador">Mis proyectos</RouterLink>
       <RouterLink to="/mis-tareas">Mis tareas</RouterLink>
     </template>
     <RouterLink v-if="usuario.rol !== 'admin'" to="/mi-perfil">Mi perfil</RouterLink>
