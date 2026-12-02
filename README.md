@@ -53,14 +53,15 @@ npm test
 ```
 El detalle de las pruebas P1–P10 del portal y del login, con sus evidencias, está en [PRUEBAS.md](PRUEBAS.md).
 
-## 4. Usuarios habilitados de prueba
+## 4. Usuarios habilitados de prueba (ACTUALIZADO, IR AL PUNTO 9)
 Para iniciar sesión, usa Google con la misma dirección de correo registrada. No existen contraseñas locales; `db.json` solo contiene perfiles, roles y estado de las cuentas.
 
-| Rol | Correo |
-|---|---|
-| Administrador | admin@unach.cl |
-| Investigador | aperez@unach.cl, lmunoz@unach.cl |
-| Colaborador | jsoto@unach.cl, mlopez@unach.cl |
+correo: pruebascolaborador123@gmail.com
+contraseña: probando1234
+
+Para cambiar rol a colaborador, inverstigador o admin se debe editar en la base de datos, en este caso en db.json -> usuarios - id=6.
+
+El perfil viene por defecto con rol de administrador, que permite revisar todas las funciones del sistema, incluyendo las de los otros roles.
 
 ## 5. Estructura
 ```
@@ -105,15 +106,8 @@ frontend/
 ## 8. Limitaciones (pendiente para siguientes avances)
 - Las rutas y los datos del sistema siguen siendo un prototipo local con JSON Server. Aunque el servidor de autenticación valida Google, el perfil de sesión y las rutas protegidas del cliente no sustituyen autorización de servidor. No publicar este prototipo como sistema de producción hasta proteger las operaciones de datos y desplegar el backend bajo HTTPS.
 - La subida de archivos solo guarda el nombre; falta integrar la API de Google Drive.
-- Falta el logo del CDT (se solicitará al profesor Pablo). Los ODS se muestran con su número, nombre y color oficial.
+- Falta el logo del CDT. Los ODS se muestran con su número, nombre y color oficial.
 - Las portadas de las publicaciones se ingresan como enlace a una imagen; aún no se suben archivos.
 - Envío de correo al asignar tareas: versión futura.
 - Por confirmar con la contraparte: si el líder puede crear colaboradores, criterio de % de avance, módulo de estudios y pruebas (RF-16).
 
-
-## 9. Usuario para ingresar al sistema con Google
-
-correo: pruebascolaborador123@gmail.com
-contraseña: probando1234
-
-**Para cambiar rol a colaborador, inverstigador o admin se debe editar en la base de datos, en este caso en db.json -> usuarios - id=6**
