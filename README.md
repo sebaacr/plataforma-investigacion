@@ -100,3 +100,11 @@ frontend/
 - La subida de archivos solo guarda el nombre; falta integrar la API de Google Drive.
 - Envío de correo al asignar tareas: versión futura.
 - Por confirmar con la contraparte: si el líder puede crear colaboradores, criterio de % de avance, módulo de estudios y pruebas (RF-16).
+
+
+## 9. Usuario para ingresar al sistema con Google
+
+correo: pruebascolaborador123@gmail.com
+contraseña: probando1234
+
+**Para cambiar rol a colaborador, inverstigador o admin se debe editar en la base de datos, en este caso en db.json -> usuarios - id=6**
